@@ -1,0 +1,6 @@
+{
+  "name": "OpenFrontBot",
+  "description": "Full-screen hardware-accelerated WebView wrapper for OpenFront.io with automatic Economy & Nuke Bot v5.3.1 userscript injection, Cloudflare Turnstile compatibility, and native tactical controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

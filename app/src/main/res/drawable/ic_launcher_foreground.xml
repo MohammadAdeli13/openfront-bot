@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold tactical command shield + targeting reticle within 66dp safe zone (21..87) -->
+    <!-- Outer hexagonal tactical badge -->
+    <path
+        android:fillColor="#FF11223D"
+        android:pathData="M54,23 L79,36.5 L79,65.5 L54,85 L29,65.5 L29,36.5 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF38BDF8" />
+    <!-- Inner targeting ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,37 A17,17 0 1,1 53.99,37 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFF59E0B" />
+    <!-- Crosshair ticks -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M52,29h4v10h-4zM52,69h4v10h-4zM29,52h10v4h-10zM69,52h10v4h-10z" />
+    <!-- Center tactical warhead / strike core diamond -->
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M54,45 L62,54 L54,63 L46,54 Z" />
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M54,50 L58,54 L54,58 L50,54 Z" />
+</vector>

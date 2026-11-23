@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.OpenFrontBot" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/cyan_primary</item>
+        <item name="colorOnPrimary">@color/cyan_on_primary</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="colorSurface">@color/obsidian_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/obsidian_elevated</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/border_subtle</item>
+        <item name="android:windowBackground">@color/obsidian_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="p">shortEdges</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.OpenFrontBot.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.OpenFrontBot.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.OpenFrontBot.BottomSheet</item>
+    </style>
+
+    <style name="Widget.OpenFrontBot.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/obsidian_surface</item>
+    </style>
+
+</resources>

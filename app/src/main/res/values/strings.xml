@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenFrontBot</string>
+
+    <!-- Native Quick Action Pill -->
+    <string name="cd_open_bot_controls">Open bot controls and wrapper settings</string>
+    <string name="quick_action_label">BOT</string>
+
+    <!-- Error & Recovery Overlay -->
+    <string name="cd_error_icon">Connection interrupted icon</string>
+    <string name="error_title">Connection Interrupted</string>
+    <string name="error_subtitle_default">Unable to reach OpenFront.io. Check your internet connection and retry.</string>
+    <string name="error_detail_format">Error %1$d: %2$s</string>
+    <string name="error_offline_detail">No active network connection detected.</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="action_open_controls">Controls</string>
+
+    <!-- Bottom Sheet Controls -->
+    <string name="sheet_title">OpenFrontBot Controls</string>
+    <string name="sheet_subtitle">Hardware-Accelerated WebView · v5.3.1</string>
+    <string name="status_bot_injected">Bot Ready</string>
+    <string name="status_bot_pending">Waiting for Game</string>
+    <string name="status_bot_disabled">Auto-Inject Off</string>
+
+    <string name="section_quick_actions">Quick Actions</string>
+    <string name="action_reload_match">Reload</string>
+    <string name="action_reinject_bot">Re-inject Bot</string>
+    <string name="action_clear_cache">Clear Cache</string>
+
+    <string name="section_wrapper_settings">Wrapper Preferences</string>
+    <string name="pref_auto_inject_title">Auto-Inject Bot Script</string>
+    <string name="pref_auto_inject_desc">Automatically inject bot.js into openfront.io pages</string>
+    <string name="pref_keep_screen_on_title">Keep Screen On</string>
+    <string name="pref_keep_screen_on_desc">Prevent screen timeout during active matches</string>
+    <string name="pref_immersive_mode_title">Immersive Full-Screen</string>
+    <string name="pref_immersive_mode_desc">Hide system status and navigation bars</string>
+    <string name="pref_touch_isolation_title">Touch Isolation Shim</string>
+    <string name="pref_touch_isolation_desc">Prevent bot HUD drags from panning the map underneath</string>
+    <string name="pref_show_menu_pill_title">Show Quick-Action Pill</string>
+    <string name="pref_show_menu_pill_desc">Display corner pill button (if hidden, press Back for Controls)</string>
+
+    <!-- Status Toasts / Snackbars -->
+    <string name="msg_press_back_again">Press Back again to exit OpenFrontBot</string>
+    <string name="msg_renderer_recovered">WebView renderer recovered — reloading OpenFront.io</string>
+    <string name="msg_reloading_match">Reloading OpenFront.io…</string>
+    <string name="msg_bot_reinjected">Re-injected bot script into current page</string>
+    <string name="msg_bot_not_eligible">Current page is not openfront.io — injection skipped</string>
+    <string name="msg_cache_cleared">WebView cache cleared — reloading…</string>
+    <string name="msg_pill_hidden_hint">Quick-action pill hidden. Press Back anytime to access Controls.</string>
+</resources>
